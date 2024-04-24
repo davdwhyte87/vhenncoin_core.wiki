@@ -6,6 +6,10 @@ when a node starts up it gets seed nodes pulls the other nodes that they are con
 
 New nodes are selected from the seed nodes. These seed nodes are stored in the seed_nodes.json file. Anytime the server startup happens, it will connect and download the chain from these servers.
 
-- Get servers in seed_nodes.json
-- Pull the wallets and blockchain data from these nodes
-- Store these blocks on the database for each seed node
+node sync 
+- seed_node.json in config or 10% of the network
+- read sead 
+- send a message to get their wallet list
+- do consensus on this wallet list to build an actual truthful wallet list
+- for each of the wallets, get the last block 
+
