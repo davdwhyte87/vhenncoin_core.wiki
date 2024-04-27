@@ -10,8 +10,9 @@ The primary network layer is TCP. Messages should be sent as text. We have added
 - 4 = is_broadcasted? This is either 0 or 1 string. It lets the server know if this is a client request or broadcast. 
 
 **Message format for response**
-1. Response code
-2. Message
+0 - Response code
+1 - Message
+2 - Data 
 
 
 **Response codes**
