@@ -1,23 +1,27 @@
-Welcome to the vhenn_coin wiki!
+Welcome to the vhenn_coin Wiki!
 
 
 # Version 1.0 features
-Miners
+## Miners
 - Amorgens hosted node and environment
 
- User
+## User
 - The user should be able to create a wallet
 - Secure wallet with passphrase
 - User should be able to transfer coins
 - User can view the balance
 
- Node
+## Node
 - Mongodb storage
 - Http support
+- Nodes can discover new nodes in the network and inform the network about itself
+- Nodes can get chain data from other nodes and populate their data storage on startup 
+- Nodes can talk to each other to get balance consensus 
+- Nodes can broadcast transfer and wallet creation requests 
 
   
 
-#Version 2.0
+# Version 2.0
 
 
 Node
