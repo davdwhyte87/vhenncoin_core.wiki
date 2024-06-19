@@ -22,4 +22,5 @@ When reading from the DB:
 - return the block 
 
 
- 
+# Primary DB support 
+The primary DB support for kuracoin is now redb, a kv stre written in rust. 
