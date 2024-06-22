@@ -27,4 +27,8 @@ every time a node broadcasts a transaction and the executing node does not have 
 broadcast non existing wallet. 
 
 
+## Network discovery. How do new nodes tell the network about itself
+- New node sends a message to its initial seed node in server_list.json
+- receiving nodes take this info, save it and broadcast to other nodes
+- receiving nodes that already have this new node kills the function and does not broadcast 
 
