@@ -9,14 +9,14 @@ Welcome to the vhenn_coin Wiki!
 - The user should be able to create a wallet
 - Secure wallet with passphrase
 - User should be able to transfer coins
-- User can view the balance
+- User can view the balance (nodes vote on the correct balance)
 
 ## Node
 - Mongodb storage
 - Http support
 - Nodes can discover new nodes in the network and inform the network about itself
 - Nodes can get chain data from other nodes and populate their data storage on startup 
-- Nodes can talk to each other to get balance consensus 
+- Nodes can talk to each other to get a balanced consensus 
 - Nodes can broadcast transfer and wallet creation requests 
 
   
