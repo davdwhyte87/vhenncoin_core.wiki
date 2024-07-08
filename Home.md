@@ -23,6 +23,9 @@ Welcome to the vhenn_coin Wiki!
 
 # Version 2.0
 
+Minner
+- should be able to mint coins
+
 
 Node
 - Consensus on balance
